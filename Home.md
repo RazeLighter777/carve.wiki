@@ -1,0 +1,13 @@
+here's some screenshots if you wanna see how it looks
+
+### Main page
+![image](https://github.com/user-attachments/assets/c3d755cc-3167-43b5-9015-4531a03de945)
+
+### Challenge status treemap
+![image](https://github.com/user-attachments/assets/d630997e-9378-4847-8f45-bdb7fe46371a)
+
+
+### Scoreboard
+![image](https://github.com/user-attachments/assets/500c757a-8ff7-483b-9169-0ab85cd5fd75)
+
+
