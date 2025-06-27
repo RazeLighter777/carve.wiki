@@ -10,4 +10,7 @@ here's some screenshots if you wanna see how it looks
 ### Scoreboard
 ![image](https://github.com/user-attachments/assets/500c757a-8ff7-483b-9169-0ab85cd5fd75)
 
+### VM Console
+![image](https://github.com/user-attachments/assets/5cac7cc3-2346-46d3-8553-c137e2f0e059)
+
 
